@@ -19,6 +19,13 @@ local Window = Rayfield:CreateWindow({
    }
 })
 
+Rayfield:Notify({
+   Title = "Notification Title",
+   Content = "infyield Dex Rspy in one",
+   Duration = 6.5,
+   Image = "rewind",
+})
+
 local Tab = Window:CreateTab("Infyield", 4483362458)
 
 Tab:CreateButton({
