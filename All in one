@@ -1,0 +1,60 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "All In one",
+   Icon = 0,
+   LoadingTitle = "All in one scripts",
+   LoadingSubtitle = "by Villain",
+   ShowText = "Villain",
+   Theme = "Default", 
+   
+   KeySystem = True,
+   KeySettings = {
+      Title = "Keysystem",
+      Subtitle = "Key System",
+      Note = "this is for devs",
+      SaveKey = true,
+      GrabKeyFromSite = False,
+      Key = {"Villain"}
+   }
+})
+
+local Tab = Window:CreateTab("Infyield", 4483362458)
+
+Tab:CreateButton({
+    Name = "Infinite Yield",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+    end
+})
+
+local Tab = Window:CreateTab("Decomplier", 4483362458)
+
+Tab:CreateButton({
+    Name = "Best Decomplier",
+    Callback = function()
+        loadstring(game:HttpGet('https://pastebin.com/raw/A4t50nPz'))()
+    end
+})
+
+local Tab = Window:CreateTab("Secure Dex", 4483362458)
+
+Tab:CreateButton({
+    Name = "Secure Dex",
+    Callback = function()
+        loadstring(game:HttpGet("https://github.com/Tesker-103/DexRecontinued/releases/latest/download/out.lua"))()
+    end
+})
+
+local Tab = Window:CreateTab("Cobalt Rspy", 4483362458)
+
+Tab:CreateButton({
+    Name = "Cobalt Spy",
+    Callback = function()
+        loadstring(game:HttpGet("https://github.com/notpoiu/cobalt/releases/latest/download/Cobalt.luau"))()
+    end
+})
+
+
+
+
